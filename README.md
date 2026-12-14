@@ -135,7 +135,7 @@ Bar chart displayed
 
 ## 👤 Author
 
-**Your Name** · Enrollment No: `XXXXXXXX`
-GitHub: [@your-username](https://github.com/your-username)
+**Vishwas Shrivastava** · Enrollment No: `RU-26-02217`
+
 
 *Developed for academic purposes as part of the university curriculum.*
